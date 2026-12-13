@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If this plugin supports your research, please cite it as below."
+title: "Jikeyan Scholar & Clinical Research Plugin"
+version: "1.0.0"
+doi: ""
+date-released: "2026-12-13"
+license: MIT
+type: software
+repository-code: "https://github.com/871922384/jikeyan-plugin-codex"
+url: "https://github.com/871922384/jikeyan-plugin-codex"
+abstract: >-
+  Multi-harness AI agent plugin for the Jikeyan Scholar ecosystem, providing
+  36 zero-auth MCP tools, 42 R 4.6.1 verified clinical CLIs and eight research
+  workflow skills for literature discovery, open-access full-text slicing,
+  citation verification, clinical trial auditing, biostatistics, systematic
+  reviews and workspace synchronization.
+keywords:
+  - research
+  - mcp
+  - literature-search
+  - systematic-review
+  - biostatistics
+  - clinical-trials
+  - openai-codex
+  - claude-code
+  - multi-agent
+authors:
+  - name: "Jikeyan"
+    website: "https://global.jikeyan.cn"

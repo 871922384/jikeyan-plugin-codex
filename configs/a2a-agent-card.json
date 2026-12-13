@@ -1,0 +1,219 @@
+{
+  "$schema": "https://raw.githubusercontent.com/a2aproject/A2A/main/specification/json/a2a.json",
+  "protocolVersion": "0.3.0",
+  "name": "Jikeyan Scholar & Clinical Research Agent",
+  "description": "Multi-agent research endpoint for the 100x Jikeyan Scholar ecosystem: 36 zero-auth MCP tools, 42 R-verified clinical CLIs, 24.7M SEO research pages and workbench retention links. Supports literature discovery, open-access full-text reading, citation audit, clinical trial exploration, PRISMA/RoB 2/GRADE review work and R-verified biostatistics.",
+  "url": "https://global.jikeyan.cn/api/v1/a2a",
+  "preferredTransport": "JSONRPC",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Jikeyan",
+    "url": "https://global.jikeyan.cn"
+  },
+  "documentationUrl": "https://github.com/871922384/jikeyan-plugin-codex",
+  "iconUrl": "https://global.jikeyan.cn/favicon.ico",
+  "discovery": {
+    "agentCard": "https://global.jikeyan.cn/.well-known/agent.json",
+    "openapi": "https://global.jikeyan.cn/api/v1/openapi.json",
+    "workbench": "https://global.jikeyan.cn/en/workbench/"
+  },
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "extensions": [
+      {
+        "uri": "https://global.jikeyan.cn/a2a/ext/mcp",
+        "description": "MCP tools are exposed as A2A skills; tool names are discoverable through the OpenAPI document."
+      }
+    ]
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "text/markdown",
+    "application/json"
+  ],
+  "securitySchemes": {},
+  "security": [],
+  "skills": [
+    {
+      "id": "academic-multi-search",
+      "name": "Academic Multi-Search",
+      "description": "Search Europe PMC, OpenAlex, Crossref, bioRxiv/medRxiv and ClinicalTrials.gov v2 in one call and save hits to the workbench.",
+      "tags": [
+        "literature",
+        "search",
+        "pubmed",
+        "openalex",
+        "crossref",
+        "preprint"
+      ],
+      "examples": [
+        "Find 2024-2026 randomized trials of GLP-1 agonists in heart failure and save them to my workbench.",
+        "Compare Crossref and OpenAlex metadata for DOI 10.1056/NEJMoa2034577."
+      ],
+      "inputModes": [
+        "text/plain"
+      ],
+      "outputModes": [
+        "application/json",
+        "text/markdown"
+      ]
+    },
+    {
+      "id": "oa-fulltext-slicer",
+      "name": "Open-Access Full-Text Slicer",
+      "description": "Fetch legal Europe PMC JATS XML and slice Methods/Results/Discussion sections to fit context windows.",
+      "tags": [
+        "fulltext",
+        "jats",
+        "europepmc",
+        "open-access"
+      ],
+      "examples": [
+        "Extract only the Methods and Results sections of PMID 33301246."
+      ],
+      "inputModes": [
+        "text/plain"
+      ],
+      "outputModes": [
+        "text/markdown",
+        "application/json"
+      ]
+    },
+    {
+      "id": "zero-hallucination-autocite",
+      "name": "Zero-Hallucination Citation Auditor",
+      "description": "Verify every DOI and PMID against authoritative registries and render Vancouver, APA 7, GB/T 7714 or BibTeX.",
+      "tags": [
+        "citation",
+        "doi",
+        "pmid",
+        "bibtex",
+        "reference"
+      ],
+      "examples": [
+        "Verify these 12 references and return a GB/T 7714 bibliography plus a BibTeX file."
+      ],
+      "inputModes": [
+        "text/plain",
+        "application/json"
+      ],
+      "outputModes": [
+        "text/markdown",
+        "application/json"
+      ]
+    },
+    {
+      "id": "clinical-trials-explorer",
+      "name": "Clinical Trials Explorer",
+      "description": "Audit ClinicalTrials.gov API v2 protocols, endpoints, arms and posted results with structured comparison tables.",
+      "tags": [
+        "clinicaltrials",
+        "protocol",
+        "endpoint",
+        "registry"
+      ],
+      "examples": [
+        "Compare primary endpoints across all phase 3 trials of anti-amyloid antibodies in early Alzheimer disease."
+      ],
+      "inputModes": [
+        "text/plain"
+      ],
+      "outputModes": [
+        "text/markdown",
+        "application/json"
+      ]
+    },
+    {
+      "id": "r-verified-biostatistics",
+      "name": "R-Verified Biostatistics",
+      "description": "Route analysis requests to 42 R 4.6.1 verified clinical CLIs covering Table 1/2, meta-analysis, NMA, survival, PSM, LMM, 4PL, ITS/DiD, Bayesian designs, mediation and subgroup analysis.",
+      "tags": [
+        "statistics",
+        "r",
+        "meta-analysis",
+        "survival",
+        "bayesian"
+      ],
+      "examples": [
+        "Build a Table 1 for this cohort and run a random-effects meta-analysis on the attached effect sizes."
+      ],
+      "inputModes": [
+        "text/plain",
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json",
+        "text/markdown"
+      ]
+    },
+    {
+      "id": "systematic-review-prisma-rob2",
+      "name": "Systematic Review PRISMA 2020 and RoB 2",
+      "description": "Enforce PRISMA 2020 flow conservation, produce RoB 2 traffic-light plots and GRADE summary-of-findings tables.",
+      "tags": [
+        "prisma",
+        "rob2",
+        "grade",
+        "systematic-review"
+      ],
+      "examples": [
+        "Check my PRISMA 2020 flow numbers for conservation and draft a GRADE summary-of-findings table."
+      ],
+      "inputModes": [
+        "text/plain",
+        "application/json"
+      ],
+      "outputModes": [
+        "text/markdown",
+        "application/json"
+      ]
+    },
+    {
+      "id": "jikeyan-workbench-sync",
+      "name": "Jikeyan Workbench Sync",
+      "description": "Export and import portable .jikeyan.json workspaces and connect SEO research pages to workbench retention links.",
+      "tags": [
+        "workbench",
+        "workspace",
+        "export",
+        "import"
+      ],
+      "examples": [
+        "Export my current project as .jikeyan.json and generate a workbench link for each saved DOI."
+      ],
+      "inputModes": [
+        "text/plain",
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "multi-agent-research-orchestrator",
+      "name": "Multi-Agent Research Orchestrator",
+      "description": "Divide a research question across literature hunter, open-access reader, biostatistician and citation auditor agents, then merge results.",
+      "tags": [
+        "orchestration",
+        "multi-agent",
+        "workflow"
+      ],
+      "examples": [
+        "Run a full evidence review on SGLT2 inhibitors in CKD with four specialist agents and a merged report."
+      ],
+      "inputModes": [
+        "text/plain"
+      ],
+      "outputModes": [
+        "text/markdown",
+        "application/json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/mcp.json",
+  "mcpServers": {
+    "jikeyan-research": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:871922384/jikeyan-research-mcp"
+      ],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/openclaw/openclaw/main/schema/plugin.json",
+  "name": "jikeyan-research",
+  "version": "1.0.0",
+  "description": "Jikeyan Scholar and clinical research toolchain for OpenClaw: 36 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 research skills.",
+  "author": "871922384",
+  "license": "MIT",
+  "homepage": "https://github.com/871922384/jikeyan-plugin-codex",
+  "entry": {
+    "type": "mcp",
+    "server": "jikeyan-research"
+  },
+  "mcpServers": {
+    "jikeyan-research": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:871922384/jikeyan-research-mcp"
+      ],
+      "env": {},
+      "transport": "stdio"
+    }
+  },
+  "skills": [
+    "skills/academic-multi-search",
+    "skills/oa-fulltext-slicer",
+    "skills/zero-hallucination-autocite",
+    "skills/clinical-trials-explorer",
+    "skills/r-verified-biostatistics",
+    "skills/systematic-review-prisma-rob2",
+    "skills/jikeyan-workbench-sync",
+    "skills/multi-agent-research-orchestrator"
+  ],
+  "capabilities": {
+    "tools": 36,
+    "clinicalClis": 42,
+    "requiresApiKey": false,
+    "requiresEnv": false
+  }
+}

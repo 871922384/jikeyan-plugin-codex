@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "jikeyan-plugin-codex",
+  "version": "1.0.0",
+  "displayName": "Jikeyan Scholar & Clinical Research Plugin",
+  "description": "Jikeyan Scholar ecosystem for Claude Code: 36 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 reusable research skills covering multi-source literature search, open-access full-text slicing, citation verification, trial auditing, PRISMA/RoB 2/GRADE review support and workbench sync.",
+  "author": {
+    "name": "Jikeyan",
+    "url": "https://global.jikeyan.cn"
+  },
+  "publisher": "871922384",
+  "license": "MIT",
+  "homepage": "https://github.com/871922384/jikeyan-plugin-codex",
+  "repository": "https://github.com/871922384/jikeyan-plugin-codex",
+  "keywords": [
+    "claude-code",
+    "research",
+    "mcp",
+    "literature-search",
+    "systematic-review",
+    "biostatistics"
+  ],
+  "skills": [
+    "./skills/academic-multi-search",
+    "./skills/oa-fulltext-slicer",
+    "./skills/zero-hallucination-autocite",
+    "./skills/clinical-trials-explorer",
+    "./skills/r-verified-biostatistics",
+    "./skills/systematic-review-prisma-rob2",
+    "./skills/jikeyan-workbench-sync",
+    "./skills/multi-agent-research-orchestrator"
+  ],
+  "mcpServers": {
+    "jikeyan-research": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:871922384/jikeyan-research-mcp"
+      ],
+      "env": {}
+    }
+  }
+}

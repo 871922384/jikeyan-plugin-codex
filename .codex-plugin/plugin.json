@@ -1,0 +1,80 @@
+{
+  "$schema": "https://raw.githubusercontent.com/openai/codex/main/docs/plugin.schema.json",
+  "name": "jikeyan-plugin-codex",
+  "version": "1.0.0",
+  "displayName": "Jikeyan Scholar & Clinical Research Plugin",
+  "shortDescription": "36 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 research skills for literature search, full-text slicing, citation audit, trial exploration and biostatistics.",
+  "description": "Connects the Jikeyan Scholar ecosystem to OpenAI Codex: multi-source literature discovery (Europe PMC, OpenAlex, Crossref, bioRxiv/medRxiv, ClinicalTrials.gov v2), legal open-access full-text slicing, zero-hallucination citation verification, R 4.6.1 verified clinical statistical pipelines, PRISMA 2020 / RoB 2 / GRADE review support, and workbench workspace sync. No API key, no environment variables, no account required.",
+  "publisher": "871922384",
+  "author": {
+    "name": "Jikeyan",
+    "url": "https://global.jikeyan.cn"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/871922384/jikeyan-plugin-codex",
+  "repository": "https://github.com/871922384/jikeyan-plugin-codex",
+  "keywords": [
+    "codex",
+    "plugin",
+    "mcp",
+    "research",
+    "literature-search",
+    "systematic-review",
+    "clinical-trials",
+    "biostatistics",
+    "r",
+    "a2a"
+  ],
+  "skills": [
+    {
+      "name": "academic-multi-search",
+      "path": "skills/academic-multi-search/SKILL.md",
+      "description": "Multi-source academic search across Europe PMC, OpenAlex, Crossref, bioRxiv/medRxiv and ClinicalTrials.gov v2, with one-click saving to the Jikeyan workbench."
+    },
+    {
+      "name": "oa-fulltext-slicer",
+      "path": "skills/oa-fulltext-slicer/SKILL.md",
+      "description": "Slice legal open-access JATS XML full text into section-level evidence without overflowing the model context."
+    },
+    {
+      "name": "zero-hallucination-autocite",
+      "path": "skills/zero-hallucination-autocite/SKILL.md",
+      "description": "Cross-verify every DOI and PMID before citing, then render Vancouver, APA 7, GB/T 7714 or BibTeX."
+    },
+    {
+      "name": "clinical-trials-explorer",
+      "path": "skills/clinical-trials-explorer/SKILL.md",
+      "description": "Audit ClinicalTrials.gov API v2 protocols, endpoints, arms and results with structured comparison tables."
+    },
+    {
+      "name": "r-verified-biostatistics",
+      "path": "skills/r-verified-biostatistics/SKILL.md",
+      "description": "Route analysis requests to the correct R 4.6.1 verified clinical CLI: Table 1/2, meta, NMA, survival, PSM, LMM, 4PL, ITS/DiD, Bayesian designs and more."
+    },
+    {
+      "name": "systematic-review-prisma-rob2",
+      "path": "skills/systematic-review-prisma-rob2/SKILL.md",
+      "description": "PRISMA 2020 flow conservation, RoB 2 traffic-light assessment and GRADE summary-of-findings tables."
+    },
+    {
+      "name": "jikeyan-workbench-sync",
+      "path": "skills/jikeyan-workbench-sync/SKILL.md",
+      "description": "Export and import portable .jikeyan.json workspaces and map SEO pages to workbench retention links."
+    },
+    {
+      "name": "multi-agent-research-orchestrator",
+      "path": "skills/multi-agent-research-orchestrator/SKILL.md",
+      "description": "Split research work across literature hunter, open-access reader, biostatistician and citation auditor agents."
+    }
+  ],
+  "mcpServers": {
+    "jikeyan-research": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:871922384/jikeyan-research-mcp"
+      ],
+      "env": {}
+    }
+  }
+}

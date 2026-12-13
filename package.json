@@ -1,0 +1,47 @@
+{
+  "name": "jikeyan-plugin-codex",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-harness plugin exposing the Jikeyan Scholar ecosystem: 36 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 research skills.",
+  "type": "module",
+  "bin": {
+    "jikeyan-plugin": "bin/install-jikeyan-plugin.mjs"
+  },
+  "files": [
+    ".codex-plugin",
+    ".claude-plugin",
+    ".mcp.json",
+    "configs",
+    "skills",
+    "bin",
+    "README.md",
+    "LICENSE",
+    "CITATION.cff"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "install:plugin": "node bin/install-jikeyan-plugin.mjs",
+    "validate": "node --test test/validate-plugin.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "codex-plugin",
+    "claude-code",
+    "mcp",
+    "research",
+    "biostatistics",
+    "systematic-review"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/871922384/jikeyan-plugin-codex.git"
+  },
+  "author": {
+    "name": "Jikeyan",
+    "url": "https://global.jikeyan.cn"
+  },
+  "homepage": "https://github.com/871922384/jikeyan-plugin-codex"
+}

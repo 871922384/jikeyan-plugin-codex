@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "jikeyan-marketplace",
+  "version": "1.0.0",
+  "description": "Jikeyan marketplace: scholar search, clinical research and biostatistics tooling for Claude Code.",
+  "owner": {
+    "name": "871922384",
+    "url": "https://github.com/871922384"
+  },
+  "plugins": [
+    {
+      "name": "jikeyan-plugin-codex",
+      "source": "./",
+      "description": "36 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 research skills for Claude Code.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Jikeyan",
+        "url": "https://global.jikeyan.cn"
+      },
+      "homepage": "https://github.com/871922384/jikeyan-plugin-codex",
+      "license": "MIT",
+      "keywords": [
+        "research",
+        "mcp",
+        "literature",
+        "biostatistics",
+        "systematic-review"
+      ]
+    }
+  ]
+}
