@@ -46,8 +46,8 @@ function targetSpec(target, home) {
         dir: path.join(home, '.codex', 'plugins', 'jikeyan-plugin-codex'),
         manifest: path.join(REPO_ROOT, '.codex-plugin', 'plugin.json'),
         skills: path.join(REPO_ROOT, 'skills'),
-        note: 'Codex loads plugin.json from the plugin directory. Skills are copied alongside so they resolve after install.',
-        hint: 'Then in ~/.codex/config.toml add: [mcp_servers.jikeyan-research] command = "npx" args = ["-y", "github:871922384/jikeyan-research-mcp"]',
+        note: 'Stages plugin.json and skills/ in the Codex plugin directory. For the full plugin and automatic MCP registration use: codex plugin marketplace add 871922384/jikeyan-plugin-codex && codex plugin add jikeyan-plugin-codex@jikeyan-marketplace.',
+        hint: 'Offline only: add [mcp_servers.jikeyan-research] command = "npx" args = ["-y", "github:871922384/jikeyan-research-mcp"] to ~/.codex/config.toml, then run codex mcp list',
       };
     case 'claude':
       return {

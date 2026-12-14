@@ -59,13 +59,28 @@ Targets: `codex`, `claude`, `cursor`, `windsurf`, `vscode`, `openclaw`, `print`.
 
 ### OpenAI Codex
 
+Install through the Codex plugin marketplace. This loads the plugin and its
+skills and registers the MCP server automatically:
+
+```bash
+codex plugin marketplace add 871922384/jikeyan-plugin-codex
+codex plugin add jikeyan-plugin-codex@jikeyan-marketplace
+```
+
+Verify with `codex mcp list`; `jikeyan-research` should be listed as enabled.
+
+Offline alternative: stage the manifest and skills locally, then register the
+server by hand.
+
 ```bash
 node bin/install-jikeyan-plugin.mjs --target codex --apply
 ```
 
 This copies `plugin.json` and `skills/` into
-`~/.codex/plugins/jikeyan-plugin-codex/`. Register the server in
-`~/.codex/config.toml`:
+`~/.codex/plugins/jikeyan-plugin-codex/`. Codex discovers plugins through its
+marketplace, so use the marketplace commands above for the full plugin; the
+installer path plus the fragment below is enough for the MCP tooling alone.
+Register the server in `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.jikeyan-research]
