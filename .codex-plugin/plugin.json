@@ -3,7 +3,7 @@
   "name": "jikeyan-plugin-codex",
   "version": "1.0.0",
   "displayName": "Jikeyan Scholar & Clinical Research Plugin",
-  "shortDescription": "36 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 research skills for literature search, full-text slicing, citation audit, trial exploration and biostatistics.",
+  "shortDescription": "44 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 research skills for literature search, full-text slicing, citation audit, trial exploration and biostatistics.",
   "description": "Connects the Jikeyan Scholar ecosystem to OpenAI Codex: multi-source literature discovery (Europe PMC, OpenAlex, Crossref, bioRxiv/medRxiv, ClinicalTrials.gov v2), legal open-access full-text slicing, zero-hallucination citation verification, R 4.6.1 verified clinical statistical pipelines, PRISMA 2020 / RoB 2 / GRADE review support, and workbench workspace sync. No API key, no environment variables, no account required.",
   "publisher": "871922384",
   "author": {

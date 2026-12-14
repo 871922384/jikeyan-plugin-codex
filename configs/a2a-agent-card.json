@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/a2aproject/A2A/main/specification/json/a2a.json",
   "protocolVersion": "0.3.0",
   "name": "Jikeyan Scholar & Clinical Research Agent",
-  "description": "Multi-agent research endpoint for the 100x Jikeyan Scholar ecosystem: 36 zero-auth MCP tools, 42 R-verified clinical CLIs, 24.7M SEO research pages and workbench retention links. Supports literature discovery, open-access full-text reading, citation audit, clinical trial exploration, PRISMA/RoB 2/GRADE review work and R-verified biostatistics.",
+  "description": "Multi-agent research endpoint for the Jikeyan Scholar ecosystem: 44 zero-auth MCP tools, 42 R-verified clinical CLIs, 24.7M SEO research pages and workbench retention links. Supports literature discovery, open-access full-text reading, citation audit, clinical trial exploration, PRISMA/RoB 2/GRADE review work and R-verified biostatistics.",
   "url": "https://global.jikeyan.cn/api/v1/a2a",
   "preferredTransport": "JSONRPC",
   "version": "1.0.0",

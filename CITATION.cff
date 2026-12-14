@@ -10,7 +10,7 @@ repository-code: "https://github.com/871922384/jikeyan-plugin-codex"
 url: "https://github.com/871922384/jikeyan-plugin-codex"
 abstract: >-
   Multi-harness AI agent plugin for the Jikeyan Scholar ecosystem, providing
-  36 zero-auth MCP tools, 42 R 4.6.1 verified clinical CLIs and eight research
+  44 zero-auth MCP tools, 42 R 4.6.1 verified clinical CLIs and eight research
   workflow skills for literature discovery, open-access full-text slicing,
   citation verification, clinical trial auditing, biostatistics, systematic
   reviews and workspace synchronization.

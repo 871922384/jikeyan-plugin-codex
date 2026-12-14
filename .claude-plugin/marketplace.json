@@ -11,7 +11,7 @@
     {
       "name": "jikeyan-plugin-codex",
       "source": "./",
-      "description": "36 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 research skills for Claude Code.",
+      "description": "44 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 research skills for Claude Code.",
       "version": "1.0.0",
       "author": {
         "name": "Jikeyan",

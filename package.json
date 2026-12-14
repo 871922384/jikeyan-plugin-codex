@@ -2,7 +2,7 @@
   "name": "jikeyan-plugin-codex",
   "version": "1.0.0",
   "private": true,
-  "description": "Multi-harness plugin exposing the Jikeyan Scholar ecosystem: 36 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 research skills.",
+  "description": "Multi-harness plugin exposing the Jikeyan Scholar ecosystem: 44 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 research skills.",
   "type": "module",
   "bin": {
     "jikeyan-plugin": "bin/install-jikeyan-plugin.mjs"

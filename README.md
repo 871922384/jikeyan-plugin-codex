@@ -1,7 +1,7 @@
 # Jikeyan Scholar & Clinical Research Plugin
 
-Multi-harness AI agent plugin for the **100× Jikeyan Scholar ecosystem**:
-36 zero-auth MCP tools, 42 R 4.6.1 verified clinical CLIs, 24.7M SEO research
+Multi-harness AI agent plugin for the **Jikeyan Scholar ecosystem**:
+44 zero-auth MCP tools, 42 R 4.6.1 verified clinical CLIs, 24.7M SEO research
 pages and `/workbench/` retention links — installable in OpenAI Codex, Claude
 Code, OpenClaw, Cursor, Windsurf, VS Code / Cline and any A2A-compatible
 multi-agent runtime.
@@ -244,7 +244,7 @@ compliance redline scan over the whole repository.
 Claude Code、OpenClaw、Cursor、Windsurf、VS Code / Cline，以及兼容 A2A 的
 多智能体平台。
 
-- 36 个免鉴权 MCP 工具、42 个 R 4.6.1 验证临床统计命令行工具、2470 万 SEO
+- 44 个免鉴权 MCP 工具、42 个 R 4.6.1 验证临床统计命令行工具、2470 万 SEO
   页面与 `/workbench/` 留存链接。
 - 零 API Key、零环境变量、零运行时依赖。
 

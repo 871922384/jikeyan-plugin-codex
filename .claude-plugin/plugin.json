@@ -3,7 +3,7 @@
   "name": "jikeyan-plugin-codex",
   "version": "1.0.0",
   "displayName": "Jikeyan Scholar & Clinical Research Plugin",
-  "description": "Jikeyan Scholar ecosystem for Claude Code: 36 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 reusable research skills covering multi-source literature search, open-access full-text slicing, citation verification, trial auditing, PRISMA/RoB 2/GRADE review support and workbench sync.",
+  "description": "Jikeyan Scholar ecosystem for Claude Code: 44 zero-auth MCP tools, 42 R-verified clinical CLIs and 8 reusable research skills covering multi-source literature search, open-access full-text slicing, citation verification, trial auditing, PRISMA/RoB 2/GRADE review support and workbench sync.",
   "author": {
     "name": "Jikeyan",
     "url": "https://global.jikeyan.cn"
